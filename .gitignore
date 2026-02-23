@@ -1,0 +1,27 @@
+# --- Datasets (CRITICAL: DO NOT PUSH THESE) ---
+# Unified dataset generated in dataset_analysis.ipynb
+unified_st_dataset.npz
+
+# Raw dataset files referenced in code
+pems04.npz
+PEMS07.npz
+pems08.npz
+yellow_tripdata_2016-07.csv
+
+# General catch-all for large data formats
+*.npz
+*.csv
+# Note: Keep looker_studio_data.csv if required by your Git repo, 
+# otherwise ignore it and upload directly to Looker Studio.
+
+# --- Model Outputs & Temporary Files ---
+# Traditional model predictions
+y_pred_tradi.npy
+
+# PDFormer model predictions
+y_pred_pdformer.npy
+
+# --- Environment & Notebooks ---
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]

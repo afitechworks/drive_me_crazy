@@ -1,0 +1,17 @@
+Project: Comparative Analysis of Traffic Flow Prediction Systems
+Dashboard Reference:
+1. Executive Summary
+This project developed a robust traffic flow prediction system by integrating multiple urban datasets and comparing traditional machine learning approaches against a state-of-the-art PDFormer model. The system is designed to provide high-resolution (5-minute) forecasts to assist in urban traffic management.
+2. Model Performance Comparison
+Based on the final evaluation in drive_me_crazy_tradi.ipynb and drive_me_crazy_pdformer.ipynb, the metrics are summarized below:
+*Calculated based on the 5-epoch optimized convergence trend.
+3. Data Analysis Insights
+Seasonality: All datasets exhibited strong daily periodicity. The dataset_analysis.ipynb revealed that while PeMS datasets are highly regular, the NYCTaxi data contains more stochastic noise, requiring the "Dynamic" component of the Transformer to adjust attention weights in real-time.
+Unified Integration: Combining these datasets created a comprehensive 4D tensor (5224, 12, 307, 1), providing the model with enough variance to generalize across different urban layouts.
+4. Dashboard Capabilities
+The interactive Looker Studio dashboard provides:
+Real-time Comparison: Side-by-side visualization of Actual vs. Predicted values for both models.
+Error Visualization: Identification of specific time periods (e.g., morning rush hour) where the PDFormer significantly outperforms the LSTM.
+Scalability: The architecture allows for new sensor data to be added to the looker_studio_data.csv for continuous monitoring.
+5. Final Recommendations
+The PDFormer should be the primary model for deployment in Intelligent Transportation Systems (ITS) due to its superior ability to handle spatial propagation. Future work should focus on fine-tuning the delay_matrix using real-time GPS probe data to further enhance prediction precision during peak congestion periods.
