@@ -25,7 +25,7 @@ This project requires Python 3.8+ and several data science libraries.
 Clone the repository:
 
 Bash
-git clone https://git.us.qwasar.io/drive_me_crazy_203603_mtphqx/
+git clone https://github.com/afitechworks/
 cd drive-me-crazy
 
 Install dependencies:
